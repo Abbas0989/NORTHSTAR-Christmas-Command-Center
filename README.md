@@ -1,6 +1,7 @@
 # 🎄 NORTHSTAR — Christmas Command Center
 
 A festive Christmas management dashboard built with **Python** and **Streamlit**.
+https://northstar-christmas-command-center-cpvwtqjbgqsd32pdkp7d9k.streamlit.app/
 
 NORTHSTAR brings Christmas planning into one place, helping users organize gifts, manage Secret Santa assignments, track deliveries, maintain wishlists, and enjoy Christmas trivia.
 
