@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Private application data
+gifts.json
+participants.json
+assignments.json
+deliveries.json
+wishlist.json
+
+# Secrets
+.streamlit/secrets.toml
+
+# Editor files
+.vscode/
